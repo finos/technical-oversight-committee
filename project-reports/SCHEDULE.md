@@ -32,27 +32,23 @@
 | Currency Reference Data | 18th November 2026 | [date] | Pending | | |
 | kdb+ | 2nd December 2026 | [date] | Pending | | |
 | TimeBase CE | 2nd December 2026 | [date] | Pending | | |
-| Fluxnova | 16th December 2026 | [date] | Pending | | |
-| OpenMAMA | 16th December 2026 | [date] | Pending | | |
-| Product Control Common Template | 16th December 2026 | [date] | Pending | | |
-| Commodities Payout | 13th January 2027 | [date] | Pending | | |
-| Commodities Reference Data | 13th January 2027 | [date] | Pending | | |
-| Rune | 27th January 2027 | [date] | Pending | | |
-| TRAC d.a.p. | 27th January 2027 | [date] | Pending | | |
-| TraderX | 10th February 2027 | [date] | Pending | | |
-| JupyterLab Templates | 10th February 2027 | [date] | Pending | | |
-| Regular Table | 24th February 2027 | [date] | Pending | | |
-| VUU | 24th February 2027 | [date] | Pending | | |
-| FIN-OCR | 10th March 2027 | [date] | Pending | | |
-| Accessibility Theme Builder | 10th March 2027 | [date] | Pending | | |
-| REST API Specification | 10th March 2027 | [date] | Pending | | |
-| Symphony BDK Java | 24th March 2027 | [date] | Pending | | |
-| Symphony BDK Python | 24th March 2027 | [date] | Pending | | |
-| Symphony Generator | 7th April 2027 | [date] | Pending | | |
-| Symphony Media Bridge | 7th April 2027 | [date] | Pending | | |
-| Symphony Electron | 21st April 2027 | [date] | Pending | | |
-| MessageML Utilities | 21st April 2027 | [date] | Pending | | |
-| Spring Bot | 5th May 2027 | [date] | Pending | | |
+| Fluxnova | 16th December 2026 | [date] | Completed | Presented 16th December 2026 | |
+| Rune | 13th January 2027 | [date] | Pending | | |
+| TRAC d.a.p. | 13th January 2027 | [date] | Pending | | |
+| TraderX | 27th January 2027 | [date] | Pending | | |
+| JupyterLab Templates | 27th January 2027 | [date] | Pending | | |
+| Regular Table | 10th February 2027 | [date] | Pending | | |
+| VUU | 10th February 2027 | [date] | Pending | | |
+| FIN-OCR | 24th February 2027 | [date] | Pending | | |
+| Accessibility Theme Builder | 24th February 2027 | [date] | Pending | | |
+| REST API Specification | 24th February 2027 | [date] | Pending | | |
+| Symphony BDK Java | 10th March 2027 | [date] | Pending | | |
+| Symphony BDK Python | 10th March 2027 | [date] | Pending | | |
+| Symphony Generator | 24th March 2027 | [date] | Pending | | |
+| Symphony Media Bridge | 24th March 2027 | [date] | Pending | | |
+| Symphony Electron | 7th April 2027 | [date] | Pending | | |
+| MessageML Utilities | 7th April 2027 | [date] | Pending | | |
+| Spring Bot | 21st April 2027 | [date] | Pending | | |
 
 
 
