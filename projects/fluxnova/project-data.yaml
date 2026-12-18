@@ -1,0 +1,73 @@
+header:
+  schema-version: 2.1.0 # Security Insights v2.1.0 - https://github.com/ossf/security-insights
+  last-updated: '2026-12-16'
+  last-reviewed: '2026-12-16'
+  url: https://raw.githubusercontent.com/finos/technical-oversight-committee/main/projects/fluxnova/project-data.yaml
+  comment: |
+    This data is being collected as part of the graduation of the Fluxnova project
+    from Incubating to Graduated. Graduation request: https://github.com/finos/community/issues/462
+
+project:
+  name: "Fluxnova"
+  homepage: "https://fluxnova.finos.org/"
+  administrators:
+    - name: "Harish Malavade"
+      affiliation: "Fidelity Investments"
+      social: "HarishMalavade"
+      primary: true
+    - name: "Prajwol Bhandari"
+      affiliation: "Fidelity Investments"
+      social: "prajwolbhandari1"
+      primary: false
+    - name: "Pieter Schutte"
+      affiliation: "NatWest"
+      social: "pieter-schutte"
+      primary: false
+    - name: "Suresh Muthukaruppasamy"
+      affiliation: "NatWest"
+      social: "SureshMuthukaruppasamy"
+      primary: false
+    - name: "Kris West"
+      affiliation: "NatWest"
+      social: "kriswest"
+      primary: false
+    - name: "Aurelian Apostol"
+      affiliation: "Deutsche Bank AG"
+      social: "aurelian-valeriu-apostol-db"
+      primary: false
+    - name: "Gabor Herr"
+      affiliation: "Deutsche Bank AG"
+      social: "gaborherr-db"
+      primary: false
+    - name: "Andrew Bonham"
+      affiliation: "Capital One"
+      social: "andy9876"
+      primary: false
+    - name: "Jaime Mantilla"
+      affiliation: "Capital One"
+      social: "eljaime"
+      primary: false
+  documentation:
+    quickstart-guide: "https://docs.fluxnova.finos.org/manual/3.1/get-started/"
+    detailed-guide: "https://docs.fluxnova.finos.org/manual/3.1/"
+  repositories:
+    - name: "fluxnova-bpm-platform"
+      url: "https://github.com/finos/fluxnova-bpm-platform"
+      comment: |
+        Core BPMN/DMN engine, REST API, web apps and distributions. Also holds the project-wide
+        governance, maintainer roster and security-insights.yml, which lists all Fluxnova repositories.
+    - name: "fluxnova-modeler"
+      url: "https://github.com/finos/fluxnova-modeler"
+      comment: |
+        Desktop application for modeling BPMN, DMN and Forms.
+    - name: "fluxnova-control-center"
+      url: "https://github.com/finos/fluxnova-control-center"
+      comment: |
+        Web application for monitoring and interacting with the engine.
+    - name: "fluxnova-plugins"
+      url: "https://github.com/finos/fluxnova-plugins"
+      comment: |
+        Engine plugins, including backward compatibility and agentic/MCP support.
+  vulnerability-reporting:
+    reports-accepted: true
+    bug-bounty-available: false
