@@ -30,9 +30,9 @@
 | 5-Spot Machine Scheduler | 18th November 2026 | [date] | Pending | | [Link](2026/2026-H2-5-Spot.md) |
 | Common Domain Model | 18th November 2026 | [date] | Pending | | |
 | Currency Reference Data | 18th November 2026 | [date] | Pending | | |
-| kdb+ | 2nd December 2026 | [date] | Pending | | |
-| TimeBase CE | 2nd December 2026 | [date] | Pending | | |
 | Fluxnova | 16th December 2026 | [date] | Completed | Presented 16th December 2026 | |
+| kdb+ | 13th January 2027 | [date] | Pending | Rescheduled from 2nd December 2026 | |
+| TimeBase CE | 13th January 2027 | [date] | Pending | Rescheduled from 2nd December 2026 | |
 | Rune | 13th January 2027 | [date] | Pending | | |
 | TRAC d.a.p. | 13th January 2027 | [date] | Pending | | |
 | TraderX | 27th January 2027 | [date] | Pending | | |
